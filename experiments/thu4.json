@@ -1,0 +1,19 @@
+{
+    "note": "Từ thu3, thêm augmentation nâng cao: mỗi ảnh thật tạo 1 bản sao được dán thêm 1–4 ô tô và 0–3 người cỡ nhỏ cắt từ simulator (offline.paste_car, paste_person, apply_to real), vì xe đỗ và người nhỏ ở lề đường là loại vật thể còn bị bỏ sót nhiều nhất; kỳ vọng AP50 person và recall trên ảnh thật tăng.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_car": 4,
+      "paste_person": 3
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+}
